@@ -405,7 +405,7 @@
         throw new Error(data.error || 'Could not send enquiry right now.');
       }
       form.reset();
-      statusEl.textContent = "Thank you. Your enquiry is in — our studio will be in touch shortly.";
+      statusEl.textContent = "Thank you. Your enquiry is in — we'll be in touch shortly.";
       statusEl.classList.add('enquiry-form__status--ok');
     } catch (err) {
       statusEl.textContent = (err && err.message) ? err.message : 'Could not send right now. Please email hello@refinedjoinery.com.au directly.';
